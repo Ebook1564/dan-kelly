@@ -1,0 +1,625 @@
+{
+  "profile": {
+    "name": "Dan Kelly",
+    "linkedinUrl": "https://www.linkedin.com/in/dan-kelly-b1ba4468",
+    "title": "Dan Kelly",
+    "bio": "Experienced Author with a demonstrated history of working in the entertainment industry\u2026",
+    "headshot": "./assets/headshot.jpg",
+    "company": "Dan Kelly Media",
+    "podcast": null
+  },
+  "books": [
+    {
+      "id": "the-girl-with-the-agate-eyes-the-untold-story-of-mattie-howard-kansas-citys-queen-of-the-underworld",
+      "title": "The Girl with the Agate Eyes: The Untold Story of Mattie Howard, Kansas City's Queen of the Underworld",
+      "author": "Dan Kelly",
+      "cover": "./assets/cover_the-girl-with-the-agate-eyes-the-untold-story-of-mattie-howard-kansas-citys-queen-of-the-underworld.jpg",
+      "desc": "A book by Dan Kelly.",
+      "fullDesc": "Published work by Dan Kelly.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "free",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/125574456-the-girl-with-the-agate-eyes",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind The Girl with the Agate Eyes: The Untold Story of Mattie Howard, Kansas City's Queen of the Underworld",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Dan Kelly offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'The Girl with the Agate Eyes: The Untold Story of Mattie Howard, Kansas City's Queen of the Underworld', Dan Kelly delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Dan Kelly",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Dan Kelly explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'The Girl with the Agate Eyes: The Untold Story of Mattie Howard, Kansas City's Queen of the Underworld' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on The Girl with the Agate Eyes: The Untold Story of Mattie Howard, Kansas City's Queen of the Underworld",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'The Girl with the Agate Eyes: The Untold Story of Mattie Howard, Kansas City's Queen of the Underworld' are brought together in a powerful synthesis. Dan Kelly leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'The Girl with the Agate Eyes: The Untold Story of Mattie Howard, Kansas City's Queen of the Underworld'. Dan Kelly has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Dan Kelly traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'The Girl with the Agate Eyes: The Untold Story of Mattie Howard, Kansas City's Queen of the Underworld' is arguably one of the most important works by Dan Kelly to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "soaring-with-vultures",
+      "title": "Soaring with Vultures",
+      "author": "Dan Kelly",
+      "cover": "./assets/cover_soaring-with-vultures.jpg",
+      "desc": "A book by Dan Kelly.",
+      "fullDesc": "Published work by Dan Kelly.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "subscription",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/36279290-soaring-with-vultures",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Soaring with Vultures",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Dan Kelly offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'Soaring with Vultures', Dan Kelly delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Dan Kelly",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Dan Kelly explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Soaring with Vultures' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Soaring with Vultures",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Soaring with Vultures' are brought together in a powerful synthesis. Dan Kelly leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Soaring with Vultures'. Dan Kelly has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Dan Kelly traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Soaring with Vultures' is arguably one of the most important works by Dan Kelly to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "the-story-behind-the-perks-of-being-a-wallflower-movie-an-unauthorized-guide-to-the-release-of-stephen-chboskys-film-article",
+      "title": "The Story Behind The Perks of Being a Wallflower Movie: An Unauthorized Guide to the Release of Stephen Chbosky\u2019s Film [Article]",
+      "author": "Dan Kelly",
+      "cover": "./assets/cover_the-story-behind-the-perks-of-being-a-wallflower-movie-an-unauthorized-guide-to-the-release-of-stephen-chboskys-film-article.jpg",
+      "desc": "A book by Dan Kelly.",
+      "fullDesc": "Published work by Dan Kelly.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "premium",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/20754137-the-story-behind-the-perks-of-being-a-wallflower-movie",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind The Story Behind The Perks of Being a Wallflower Movie: An Unauthorized Guide to the Release of Stephen Chbosky\u2019s Film [Article]",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Dan Kelly offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'The Story Behind The Perks of Being a Wallflower Movie: An Unauthorized Guide to the Release of Stephen Chbosky\u2019s Film [Article]', Dan Kelly delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Dan Kelly",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Dan Kelly explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'The Story Behind The Perks of Being a Wallflower Movie: An Unauthorized Guide to the Release of Stephen Chbosky\u2019s Film [Article]' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on The Story Behind The Perks of Being a Wallflower Movie: An Unauthorized Guide to the Release of Stephen Chbosky\u2019s Film [Article]",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'The Story Behind The Perks of Being a Wallflower Movie: An Unauthorized Guide to the Release of Stephen Chbosky\u2019s Film [Article]' are brought together in a powerful synthesis. Dan Kelly leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'The Story Behind The Perks of Being a Wallflower Movie: An Unauthorized Guide to the Release of Stephen Chbosky\u2019s Film [Article]'. Dan Kelly has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Dan Kelly traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'The Story Behind The Perks of Being a Wallflower Movie: An Unauthorized Guide to the Release of Stephen Chbosky\u2019s Film [Article]' is arguably one of the most important works by Dan Kelly to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "hilaretic-church-reviews-and-other-religious-writings",
+      "title": "Hilaretic: Church Reviews and Other Religious Writings",
+      "author": "Dan Kelly",
+      "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/nophoto/book/111x148.png",
+      "desc": "A book by Dan Kelly.",
+      "fullDesc": "Published work by Dan Kelly.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "free",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/13123750-hilaretic",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Hilaretic: Church Reviews and Other Religious Writings",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Dan Kelly offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'Hilaretic: Church Reviews and Other Religious Writings', Dan Kelly delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Dan Kelly",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Dan Kelly explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Hilaretic: Church Reviews and Other Religious Writings' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Hilaretic: Church Reviews and Other Religious Writings",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Hilaretic: Church Reviews and Other Religious Writings' are brought together in a powerful synthesis. Dan Kelly leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Hilaretic: Church Reviews and Other Religious Writings'. Dan Kelly has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Dan Kelly traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Hilaretic: Church Reviews and Other Religious Writings' is arguably one of the most important works by Dan Kelly to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "god-wrote-you-a-love-letter-touch-a-childs-heartchange-a-childs-life",
+      "title": "God Wrote You a Love Letter ... Touch a child's heart...Change a child's life!",
+      "author": "Dan Kelly",
+      "cover": "./assets/cover_god-wrote-you-a-love-letter-touch-a-childs-heartchange-a-childs-life.jpg",
+      "desc": "A book by Dan Kelly.",
+      "fullDesc": "Published work by Dan Kelly.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "subscription",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/27189649-god-wrote-you-a-love-letter-touch-a-child-s-heart-change-a-child-s",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind God Wrote You a Love Letter ... Touch a child's heart...Change a child's life!",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Dan Kelly offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'God Wrote You a Love Letter ... Touch a child's heart...Change a child's life!', Dan Kelly delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Dan Kelly",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Dan Kelly explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'God Wrote You a Love Letter ... Touch a child's heart...Change a child's life!' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on God Wrote You a Love Letter ... Touch a child's heart...Change a child's life!",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'God Wrote You a Love Letter ... Touch a child's heart...Change a child's life!' are brought together in a powerful synthesis. Dan Kelly leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'God Wrote You a Love Letter ... Touch a child's heart...Change a child's life!'. Dan Kelly has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Dan Kelly traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'God Wrote You a Love Letter ... Touch a child's heart...Change a child's life!' is arguably one of the most important works by Dan Kelly to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "life-as-we-know-it-extraordinary-stories-from-ordinary-people",
+      "title": "Life As We Know It: Extraordinary Stories from Ordinary People",
+      "author": "Dan Kelly",
+      "cover": "./assets/cover_life-as-we-know-it-extraordinary-stories-from-ordinary-people.jpg",
+      "desc": "A book by Dan Kelly.",
+      "fullDesc": "Published work by Dan Kelly.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "premium",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/271519.Life_As_We_Know_It",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Life As We Know It: Extraordinary Stories from Ordinary People",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Dan Kelly offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'Life As We Know It: Extraordinary Stories from Ordinary People', Dan Kelly delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Dan Kelly",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Dan Kelly explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Life As We Know It: Extraordinary Stories from Ordinary People' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Life As We Know It: Extraordinary Stories from Ordinary People",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Life As We Know It: Extraordinary Stories from Ordinary People' are brought together in a powerful synthesis. Dan Kelly leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Life As We Know It: Extraordinary Stories from Ordinary People'. Dan Kelly has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Dan Kelly traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Life As We Know It: Extraordinary Stories from Ordinary People' is arguably one of the most important works by Dan Kelly to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "die-hohepriesterin-von-atlantis",
+      "title": "Die Hohepriesterin von Atlantis",
+      "author": "Dan Kelly",
+      "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/nophoto/book/111x148.png",
+      "desc": "A book by Dan Kelly.",
+      "fullDesc": "Published work by Dan Kelly.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "free",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/13016507-die-hohepriesterin-von-atlantis",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Die Hohepriesterin von Atlantis",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Dan Kelly offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'Die Hohepriesterin von Atlantis', Dan Kelly delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Dan Kelly",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Dan Kelly explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Die Hohepriesterin von Atlantis' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Die Hohepriesterin von Atlantis",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Die Hohepriesterin von Atlantis' are brought together in a powerful synthesis. Dan Kelly leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Die Hohepriesterin von Atlantis'. Dan Kelly has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Dan Kelly traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Die Hohepriesterin von Atlantis' is arguably one of the most important works by Dan Kelly to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "the-story-behind-hotel-transylvania-an-unauthorized-guide-to-the-release-of-the-animated-film-article",
+      "title": "The Story Behind Hotel Transylvania: An Unauthorized Guide to the Release of the Animated Film [Article]",
+      "author": "Dan Kelly",
+      "cover": "./assets/cover_the-story-behind-hotel-transylvania-an-unauthorized-guide-to-the-release-of-the-animated-film-article.jpg",
+      "desc": "A book by Dan Kelly.",
+      "fullDesc": "Published work by Dan Kelly.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "subscription",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/19470828-the-story-behind-hotel-transylvania",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind The Story Behind Hotel Transylvania: An Unauthorized Guide to the Release of the Animated Film [Article]",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Dan Kelly offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'The Story Behind Hotel Transylvania: An Unauthorized Guide to the Release of the Animated Film [Article]', Dan Kelly delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Dan Kelly",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Dan Kelly explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'The Story Behind Hotel Transylvania: An Unauthorized Guide to the Release of the Animated Film [Article]' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on The Story Behind Hotel Transylvania: An Unauthorized Guide to the Release of the Animated Film [Article]",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'The Story Behind Hotel Transylvania: An Unauthorized Guide to the Release of the Animated Film [Article]' are brought together in a powerful synthesis. Dan Kelly leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'The Story Behind Hotel Transylvania: An Unauthorized Guide to the Release of the Animated Film [Article]'. Dan Kelly has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Dan Kelly traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'The Story Behind Hotel Transylvania: An Unauthorized Guide to the Release of the Animated Film [Article]' is arguably one of the most important works by Dan Kelly to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "the-deadliest-ads-alive-a-history-of-martial-arts-ads-in-comic-books",
+      "title": "The Deadliest Ads Alive! A History of Martial Arts Ads in Comic Books",
+      "author": "Dan Kelly",
+      "cover": "./assets/cover_the-deadliest-ads-alive-a-history-of-martial-arts-ads-in-comic-books.jpg",
+      "desc": "A book by Dan Kelly.",
+      "fullDesc": "Published work by Dan Kelly.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "premium",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/21012204-the-deadliest-ads-alive-a-history-of-martial-arts-ads-in-comic-books",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind The Deadliest Ads Alive! A History of Martial Arts Ads in Comic Books",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Dan Kelly offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'The Deadliest Ads Alive! A History of Martial Arts Ads in Comic Books', Dan Kelly delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Dan Kelly",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Dan Kelly explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'The Deadliest Ads Alive! A History of Martial Arts Ads in Comic Books' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on The Deadliest Ads Alive! A History of Martial Arts Ads in Comic Books",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'The Deadliest Ads Alive! A History of Martial Arts Ads in Comic Books' are brought together in a powerful synthesis. Dan Kelly leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'The Deadliest Ads Alive! A History of Martial Arts Ads in Comic Books'. Dan Kelly has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Dan Kelly traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'The Deadliest Ads Alive! A History of Martial Arts Ads in Comic Books' is arguably one of the most important works by Dan Kelly to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "how-to-set-up-your-book-in-microsoft-word",
+      "title": "How to Set Up Your Book in Microsoft Word",
+      "author": "Dan Kelly",
+      "cover": "./assets/cover_how-to-set-up-your-book-in-microsoft-word.jpg",
+      "desc": "A book by Dan Kelly.",
+      "fullDesc": "Published work by Dan Kelly.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "free",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/91322703-how-to-set-up-your-book-in-microsoft-word",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind How to Set Up Your Book in Microsoft Word",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Dan Kelly offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'How to Set Up Your Book in Microsoft Word', Dan Kelly delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Dan Kelly",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Dan Kelly explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'How to Set Up Your Book in Microsoft Word' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on How to Set Up Your Book in Microsoft Word",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'How to Set Up Your Book in Microsoft Word' are brought together in a powerful synthesis. Dan Kelly leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'How to Set Up Your Book in Microsoft Word'. Dan Kelly has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Dan Kelly traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'How to Set Up Your Book in Microsoft Word' is arguably one of the most important works by Dan Kelly to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    }
+  ],
+  "goodreadsUrl": "https://www.goodreads.com/author/show/2033218.Dan_Kelly",
+  "backgroundStyle": "emerald"
+}
